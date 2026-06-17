@@ -1,0 +1,10 @@
+degradation_type,level,ssim_value
+blur,2,0.933766
+blur,5,0.840413
+blur,10,0.782827
+noise,10,0.668175
+noise,25,0.305980
+noise,50,0.141133
+jpeg,50,0.965892
+jpeg,25,0.940766
+jpeg,10,0.878805

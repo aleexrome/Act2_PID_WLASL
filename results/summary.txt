@@ -1,0 +1,39 @@
+================================================================
+RESUMEN EJECUTIVO - Tarea 2 PID
+Dr. Javier Salas Garcia | UAEMex 2026A
+================================================================
+
+Frame de referencia: frame 26 del video 'later' (id 32320, WLASL).
+Resolucion: 320 x 240 px.
+
+--- SSIM promedio por categoria ---
+  blur   (3 niveles): 0.8523
+  noise  (3 niveles): 0.3718
+  jpeg   (3 niveles): 0.9285
+
+--- SSIM por nivel (detalle) ---
+  blur   level=2.0    SSIM = 0.933766
+  blur   level=5.0    SSIM = 0.840413
+  blur   level=10.0   SSIM = 0.782827
+  noise  level=10.0   SSIM = 0.668175
+  noise  level=25.0   SSIM = 0.305980
+  noise  level=50.0   SSIM = 0.141133
+  jpeg   level=10.0   SSIM = 0.878805
+  jpeg   level=25.0   SSIM = 0.940766
+  jpeg   level=50.0   SSIM = 0.965892
+
+--- MPJPE por nivel de perturbacion ---
+  sigma_small (0.005)  MPJPE_norm=0.006192  MPJPE_px=1.7289
+  sigma_med   (0.020)  MPJPE_norm=0.024089  MPJPE_px=6.5676
+  sigma_large (0.050)  MPJPE_norm=0.057702  MPJPE_px=16.0502
+
+--- Observacion clave para la discusion del reporte ---
+Con perturbacion sigma=0.050 sobre los 21 landmarks de la mano se obtiene
+un MPJPE de 16.05 pixeles, mientras el SSIM del frame original
+contra si mismo es 1.0 (la imagen no se toco). Esto demuestra que SSIM y
+MPJPE son metricas INDEPENDIENTES: una mide estructura visual del frame,
+la otra mide la configuracion geometrica del esqueleto. La evaluacion de
+un avatar sintetico para Lengua de Senas requiere AMBAS, porque un frame
+puede verse perfecto y tener un esqueleto roto (o viceversa).
+
+================================================================

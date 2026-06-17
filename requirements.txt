@@ -1,0 +1,11 @@
+# Tarea 2 - PID: evaluacion de SSIM y MPJPE sobre WLASL
+# Versiones heredadas de Tarea 1 + extensiones para esta tarea.
+
+python==3.12.12
+mediapipe==0.10.14
+opencv-python==4.12.0
+numpy==2.2.6
+matplotlib==3.10.7
+pandas==2.3.3
+scikit-image==0.26.0
+Pillow==12.0.0
